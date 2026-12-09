@@ -1,0 +1,9 @@
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Core\bin\Release\net8.0\ArcaneAssist.Core.deps.json
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Core\bin\Release\net8.0\ArcaneAssist.Core.dll
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Core\obj\Release\net8.0\ArcaneAssist.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Core\obj\Release\net8.0\ArcaneAssist.Core.AssemblyInfoInputs.cache
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Core\obj\Release\net8.0\ArcaneAssist.Core.AssemblyInfo.cs
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Core\obj\Release\net8.0\ArcaneAssist.Core.csproj.CoreCompileInputs.cache
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Core\obj\Release\net8.0\ArcaneAssist.Core.dll
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Core\obj\Release\net8.0\refint\ArcaneAssist.Core.dll
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Core\obj\Release\net8.0\ref\ArcaneAssist.Core.dll
