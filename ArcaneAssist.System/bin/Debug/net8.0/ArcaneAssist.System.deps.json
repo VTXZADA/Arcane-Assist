@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ArcaneAssist.System/1.0.0": {
+        "dependencies": {
+          "ArcaneAssist.Core": "1.0.0"
+        },
+        "runtime": {
+          "ArcaneAssist.System.dll": {}
+        }
+      },
+      "ArcaneAssist.Core/1.0.0": {
+        "runtime": {
+          "ArcaneAssist.Core.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ArcaneAssist.System/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ArcaneAssist.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

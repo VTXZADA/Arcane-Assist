@@ -1,0 +1,12 @@
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.System\bin\Release\net8.0\ArcaneAssist.System.deps.json
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.System\bin\Release\net8.0\ArcaneAssist.System.dll
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.System\bin\Release\net8.0\ArcaneAssist.Core.dll
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.System\obj\Release\net8.0\ArcaneAssist.System.csproj.AssemblyReference.cache
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.System\obj\Release\net8.0\ArcaneAssist.System.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.System\obj\Release\net8.0\ArcaneAssist.System.AssemblyInfoInputs.cache
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.System\obj\Release\net8.0\ArcaneAssist.System.AssemblyInfo.cs
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.System\obj\Release\net8.0\ArcaneAssist.System.csproj.CoreCompileInputs.cache
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.System\obj\Release\net8.0\ArcaneAs.72797958.Up2Date
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.System\obj\Release\net8.0\ArcaneAssist.System.dll
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.System\obj\Release\net8.0\refint\ArcaneAssist.System.dll
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.System\obj\Release\net8.0\ref\ArcaneAssist.System.dll
