@@ -1,0 +1,12 @@
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Emulation\bin\Release\net8.0\ArcaneAssist.Emulation.deps.json
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Emulation\bin\Release\net8.0\ArcaneAssist.Emulation.dll
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Emulation\bin\Release\net8.0\ArcaneAssist.Core.dll
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Emulation\obj\Release\net8.0\ArcaneAssist.Emulation.csproj.AssemblyReference.cache
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Emulation\obj\Release\net8.0\ArcaneAssist.Emulation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Emulation\obj\Release\net8.0\ArcaneAssist.Emulation.AssemblyInfoInputs.cache
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Emulation\obj\Release\net8.0\ArcaneAssist.Emulation.AssemblyInfo.cs
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Emulation\obj\Release\net8.0\ArcaneAssist.Emulation.csproj.CoreCompileInputs.cache
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Emulation\obj\Release\net8.0\ArcaneAs.536E3DBC.Up2Date
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Emulation\obj\Release\net8.0\ArcaneAssist.Emulation.dll
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Emulation\obj\Release\net8.0\refint\ArcaneAssist.Emulation.dll
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Emulation\obj\Release\net8.0\ref\ArcaneAssist.Emulation.dll
