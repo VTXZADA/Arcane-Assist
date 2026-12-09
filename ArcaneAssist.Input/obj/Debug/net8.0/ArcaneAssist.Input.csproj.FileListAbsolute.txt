@@ -1,0 +1,15 @@
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Input\bin\Debug\net8.0\ArcaneAssist.Input.deps.json
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Input\bin\Debug\net8.0\ArcaneAssist.Input.dll
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Input\bin\Debug\net8.0\ArcaneAssist.Input.pdb
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Input\bin\Debug\net8.0\ArcaneAssist.Core.dll
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Input\bin\Debug\net8.0\ArcaneAssist.Core.pdb
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Input\obj\Debug\net8.0\ArcaneAssist.Input.csproj.AssemblyReference.cache
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Input\obj\Debug\net8.0\ArcaneAssist.Input.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Input\obj\Debug\net8.0\ArcaneAssist.Input.AssemblyInfoInputs.cache
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Input\obj\Debug\net8.0\ArcaneAssist.Input.AssemblyInfo.cs
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Input\obj\Debug\net8.0\ArcaneAssist.Input.csproj.CoreCompileInputs.cache
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Input\obj\Debug\net8.0\ArcaneAs.ED8D4D3E.Up2Date
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Input\obj\Debug\net8.0\ArcaneAssist.Input.dll
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Input\obj\Debug\net8.0\refint\ArcaneAssist.Input.dll
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Input\obj\Debug\net8.0\ArcaneAssist.Input.pdb
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Input\obj\Debug\net8.0\ref\ArcaneAssist.Input.dll
