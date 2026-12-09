@@ -1,0 +1,15 @@
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Profiles\bin\Debug\net8.0\ArcaneAssist.Profiles.deps.json
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Profiles\bin\Debug\net8.0\ArcaneAssist.Profiles.dll
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Profiles\bin\Debug\net8.0\ArcaneAssist.Profiles.pdb
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Profiles\bin\Debug\net8.0\ArcaneAssist.Core.dll
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Profiles\bin\Debug\net8.0\ArcaneAssist.Core.pdb
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Profiles\obj\Debug\net8.0\ArcaneAssist.Profiles.csproj.AssemblyReference.cache
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Profiles\obj\Debug\net8.0\ArcaneAssist.Profiles.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Profiles\obj\Debug\net8.0\ArcaneAssist.Profiles.AssemblyInfoInputs.cache
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Profiles\obj\Debug\net8.0\ArcaneAssist.Profiles.AssemblyInfo.cs
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Profiles\obj\Debug\net8.0\ArcaneAssist.Profiles.csproj.CoreCompileInputs.cache
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Profiles\obj\Debug\net8.0\ArcaneAs.9F31DF45.Up2Date
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Profiles\obj\Debug\net8.0\ArcaneAssist.Profiles.dll
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Profiles\obj\Debug\net8.0\refint\ArcaneAssist.Profiles.dll
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Profiles\obj\Debug\net8.0\ArcaneAssist.Profiles.pdb
+C:\Users\ProdigioDK\Documents\Projeto Padrão\src\ArcaneAssist.Profiles\obj\Debug\net8.0\ref\ArcaneAssist.Profiles.dll
